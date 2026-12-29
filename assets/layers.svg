@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 530" fill="none">
+<defs>
+ <linearGradient id="top" x1="0" x2=".95" y1="0" y2="1"><stop stop-color="#4f627d"/><stop offset=".33" stop-color="#243249"/><stop offset=".7" stop-color="#10192b"/><stop offset="1" stop-color="#273553"/></linearGradient>
+ <linearGradient id="side"><stop stop-color="#0e162a"/><stop offset=".04" stop-color="#475771"/><stop offset=".14" stop-color="#293a51"/><stop offset=".47" stop-color="#263345"/><stop offset=".5" stop-color="#435069"/><stop offset=".54" stop-color="#0b1222"/><stop offset=".9" stop-color="#0a1124"/><stop offset="1" stop-color="#384862"/></linearGradient>
+ <linearGradient id="mint" x1="0" x2=".9" y1="0" y2="1"><stop stop-color="#ecfff9"/><stop offset=".38" stop-color="#75f7d6"/><stop offset=".75" stop-color="#18e5ac"/><stop offset="1" stop-color="#2fffd0"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#03c39f"/><stop offset=".035" stop-color="#9cffe0"/><stop offset=".11" stop-color="#32eab7"/><stop offset=".46" stop-color="#1adfaa"/><stop offset=".5" stop-color="#a1ffeb"/><stop offset=".56" stop-color="#0bb99a"/><stop offset=".9" stop-color="#009e86"/><stop offset="1" stop-color="#43f1bc"/></linearGradient>
+ <linearGradient id="glass" x2=".65" y2="1"><stop stop-color="white"/><stop offset=".36" stop-color="#acd8d5"/><stop offset=".78" stop-color="#ddf6f1"/><stop offset="1" stop-color="white"/></linearGradient>
+ <linearGradient id="metal"><stop stop-color="#698c92"/><stop offset=".04" stop-color="white"/><stop offset=".33" stop-color="#c5dad9"/><stop offset=".48" stop-color="#adc6c9"/><stop offset=".51" stop-color="white"/><stop offset=".56" stop-color="#9cb1b8"/><stop offset=".9" stop-color="#aec7ca"/><stop offset="1" stop-color="#faffff"/></linearGradient>
+ <filter id="soft" x="-60%" y="-70%" width="220%" height="250%"><feGaussianBlur stdDeviation="17"/></filter>
+ <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#68938f" opacity=".42"/></pattern>
+ <radialGradient id="fade"><stop stop-color="white"/><stop offset=".7" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+ <mask id="f"><rect width="600" height="530" fill="url(#fade)"/></mask>
+ <path id="face" d="M109 138 Q88 126 109 114L280 15Q300 4 320 15L491 114Q512 126 491 138L320 237Q300 248 280 237Z"/>
+ <path id="rim" d="M98.5 126v21q0 6 10.5 12l171 99q20 11 40 0l171-99q10.5-6 10.5-12v-21L300 233Z"/>
+ <path id="plus" d="M-6 0H6M0-6V6" stroke="#688884" stroke-width="1.6"/>
+</defs>
+<rect width="600" height="530" fill="url(#dots)" mask="url(#f)"/>
+<g stroke="#829895" stroke-width="1" stroke-dasharray="4 6" opacity=".8"><path d="M300 10V517M48 167l430 249M552 167 122 416M43 366 469 120M557 366 131 120M100 178v173M500 178v173"/></g>
+<use xlink:href="#plus" x="48" y="167"/><use xlink:href="#plus" x="552" y="167"/><use xlink:href="#plus" x="43" y="366"/><use xlink:href="#plus" x="557" y="366"/><use xlink:href="#plus" x="300" y="504"/>
+<g transform="translate(0 213)">
+<use xlink:href="#face" y="44" filter="url(#soft)" fill="#28435b" opacity=".24"/>
+<use xlink:href="#rim" fill="url(#metal)" stroke="#9ab4b6"/>
+<use xlink:href="#face" fill="url(#glass)" stroke="white" stroke-width="2"/>
+<use xlink:href="#face" transform="translate(30 12.6) scale(.9)" stroke="#7ea2a8" stroke-dasharray="3 5"/>
+</g>
+<g transform="translate(0 126)">
+<use xlink:href="#face" transform="translate(45 80) scale(.85)" filter="url(#soft)" fill="#0b756f" opacity=".45"/>
+<use xlink:href="#rim" fill="url(#edge)" stroke="#09b593"/>
+<use xlink:href="#face" fill="url(#mint)" stroke="#c1ffee" stroke-width="2"/>
+<use xlink:href="#face" transform="translate(21 9) scale(.93)" stroke="#fff" opacity=".7"/>
+</g>
+<g transform="translate(0 37)">
+<use xlink:href="#face" transform="translate(45 81) scale(.85)" filter="url(#soft)" fill="#0a423d" opacity=".56"/>
+<use xlink:href="#rim" fill="url(#side)" stroke="#142035"/>
+<use xlink:href="#face" fill="url(#top)" stroke="#5b6b82" stroke-width="1.5"/>
+<use xlink:href="#face" transform="translate(12 5) scale(.96)" stroke="#93abc6" opacity=".36"/>
+<g transform="matrix(1.13 -.65 1.13 .65 300 126)">
+<path fill="#53f6c4" fill-rule="evenodd" d="M-72 34-43-34h20L6 34h-20l-5-13h-28l-5 13zm31-29h16l-8-21Z"/>
+<path fill="white" d="M-1-34h18L50 6v-40h18v68H50L17-6v40h-4L-1 1Z"/>
+</g>
+<g stroke="#65ffd2" stroke-width="4" stroke-linecap="round"><path d="m128 157 6 3.5m7 4 6 3.5m7 4 6 3.5"/></g>
+</g>
+</svg>
